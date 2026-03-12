@@ -1,12 +1,3 @@
-"""
-JobStreet Fast Scraper
-──────────────────────
-Phase 1: Selenium collects all job card info + job IDs from listing pages (fast, no clicking).
-Phase 2: requests + ThreadPoolExecutor fetches job descriptions in parallel via direct URLs.
-
-This is ~5-10x faster than clicking each card sequentially.
-"""
-
 import csv
 import time
 import json
