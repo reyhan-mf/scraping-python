@@ -21,7 +21,7 @@ from bs4 import BeautifulSoup
 BASE_URL = "https://id.jobstreet.com/id/jobs-in-information-communication-technology"
 START_PAGE = 1
 MAX_PAGES = 106  
-OUTPUT_CSV = "jobstreet_jobs.csv"
+OUTPUT_CSV = "jobstreet_jobs2.csv"
 WAIT_TIMEOUT = 10  
 MAX_WORKERS = 8  
 REQUEST_TIMEOUT = 15  
